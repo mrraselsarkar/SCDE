@@ -1,0 +1,8 @@
+# Install PyTorch with CUDA first (https://pytorch.org); tested with torch 2.11.0+cu128.
+torch>=2.11
+numpy>=2.4
+pandas>=2.3
+pyarrow>=26
+scipy>=1.18
+scikit-learn>=1.9
+matplotlib>=3.11

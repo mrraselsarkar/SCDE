@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SCDE: Sea State Conditioned Density Ensemble for anomaly detection in marine machinery"
+type: software
+license: MIT
+repository-code: "https://github.com/mrraselsarkar/SCDE"
+authors:
+  - family-names: Sarkar
+    given-names: Md Rasel
+    orcid: "https://orcid.org/0000-0003-0516-8593"
+    affiliation: "UNSW Canberra"
+  - family-names: Chakrabortty
+    given-names: Ripon K.
+    orcid: "https://orcid.org/0000-0002-7373-0149"
+    affiliation: "UNSW Canberra"
+  - family-names: Turan
+    given-names: Hasan Hüseyin
+    orcid: "https://orcid.org/0000-0002-4667-4495"
+    affiliation: "UNSW Canberra"
+  - family-names: Jamshid-Nejad
+    given-names: Bijan
+    orcid: "https://orcid.org/0009-0004-9043-9013"
+    affiliation: "UNSW Canberra"
+  - family-names: Mo
+    given-names: Huadong
+    orcid: "https://orcid.org/0000-0002-7782-2884"
+    affiliation: "UNSW Canberra"
